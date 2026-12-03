@@ -1,306 +1,498 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-	<title>Social Futures Lab - UW CSE</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta charset="UTF-8">
-	<meta name="description" content="The Social Futures Lab is based out of the Allen School of Computer Science & Engineering at University of Washington. We are reimagining social and collaborative systems to empower people and improve society.">
+  <title>Social Futures Lab - UW CSE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="description" content="The Social Futures Lab is based out of the Allen School of Computer Science &amp; Engineering at University of Washington. We are reimagining social and collaborative systems to empower people and improve society.">
 
-	<meta property="og:title" content="Social Futures Lab">
-	<meta property="og:image" content="cover.jpg">
+  <meta property="og:title" content="Social Futures Lab">
+  <meta property="og:image" content="cover.jpg">
 
-	<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&family=Roboto+Mono:ital,wght@0,500;1,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&amp;family=Roboto+Mono:ital,wght@0,500;1,300&amp;display=swap" rel="stylesheet">
 
-	<link href="css/bootstrap.min.css" rel="stylesheet">
-	<link href="css/style.css" rel="stylesheet">
-	<link rel="stylesheet" href="css/mavo.min.css">
-	<script src="js/mavo.es5.min.js"></script>
-	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-	<link rel="stylesheet" type="text/css" href="./cursor-chat-v0.2.0/dist/style.css"/>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" type="text/css" href="./cursor-chat-v0.2.0/dist/style.css"/>
 </head>
 
-
 <body>
-	<!-- cursor chat -->
-<div id="cursor-chat-layer">
-	<input type="text" id="cursor-chat-box">
-</div>
+  <!-- cursor chat -->
+  <div id="cursor-chat-layer">
+    <input type="text" id="cursor-chat-box">
+  </div>
 
-<!-- Skip to content link -->
-<a href="#projects" class="skip-link" style="position: absolute; left: -9999px; opacity: 0;">Skip to main content</a>
+  <!-- Skip to content link -->
+  <a href="#projects" class="skip-link" style="position: absolute; left: -9999px; opacity: 0;">Skip to main content</a>
 
-	<!-- top nav -->
-	<div class="container-fluid">
-		<div class="row justify-content-md-center">
-			<div class="col-xs-12 col-sm-5 col-md-5 col-lg-5">
-				<a href="index.html"><img src="img/logo_long.png" class="logo" alt="Social Futures Lab"></a>
-			</div>
+  <!-- top nav -->
+  <div class="container-fluid">
+    <div class="row justify-content-md-center">
+      <div class="col-xs-12 col-sm-5 col-md-5 col-lg-5">
+        <a href="index.html"><img src="thumbnails/ui/logo_long.webp" class="logo" alt="Social Futures Lab" width="900" height="128" style="height: auto;"></a>
+      </div>
 
-			<div class="col-md-2 col-lg-2"></div>
+      <div class="col-md-2 col-lg-2"></div>
 
-			<div class="col-xs-12 col-sm-7 col-md-5 col-lg-5 menu">
-				<a href="research.html">Research</a>
-				<a href="members.html">Team</a>
-				<a href="resources.html">Resources</a>
-				<a href="news.html">News</a>
+      <div class="col-xs-12 col-sm-7 col-md-5 col-lg-5 menu">
+        <a href="research.html">Research</a>
+        <a href="members.html">Team</a>
+        <a href="resources.html">Resources</a>
+        <a href="news.html">News</a>
         <a href="https://sflblog.substack.com/">Blog</a>
-			</div>
-		</div>
-	</div>
+      </div>
+    </div>
+  </div>
 
+  <!-- header -->
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-xs-12 col-sm-12 col-md-12">
+        <p class="title">The <b>Social Futures Lab</b> is based out of the <a href="http://cs.uw.edu/">Allen School of Computer Science &amp; Engineering</a> at University of Washington. We are reimagining social and collaborative systems to empower people and improve society. <button type="button" class="btn btn-link" data-toggle="modal" data-target="#modalLong">
+          <img src="img/cursor-chat-btn.svg" alt="cursor chat" width="19" height="19"/>
+        </button></p>
 
-	<!-- header -->
-	<div class="container-fluid">
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12">
-				<p class="title">The <b>Social Futures Lab</b> is based out of the <a href="http://cs.uw.edu/">Allen School of Computer Science & Engineering</a> at University of Washington. We are reimagining social and collaborative systems to empower people and improve society. <button type="button" class="btn btn-link" data-toggle="modal" data-target="#modalLong">
-				  <img src="img/cursor-chat-btn.svg" alt="cursor chat"/>
-				</button></p>
+        <!-- Modal -->
+        <div class="modal fade" id="modalLong" tabindex="-1" role="dialog" aria-labelledby="modalLongTitle" aria-hidden="true">
+          <div class="modal-dialog" role="document">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h3 class="modal-title" style="font-family: 'Roboto Mono', monospace; color: black">Why do I sometimes see other cursors?</h3>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                  <span aria-hidden="true">&times;</span>
+                </button>
+              </div>
+              <div class="modal-body">
+                <p>If you're on desktop, you can chat with other visitors of this site's homepage in real time by pressing <code>/</code>. Other visitors can see your message and respond with their own messages! Press <code>Esc</code> to clear your message.</p>
+                <img src="img/cursor-chat.gif" width="960" height="413" loading="lazy" alt="Cursor chat preview" style="width: 100%; height: auto; margin-bottom: 5px"/>
+                <p><a href="https://github.com/jackyzha0/cursor-chat">Credits</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
-				<!-- Modal -->
-				<div class="modal fade" id="modalLong" tabindex="-1" role="dialog" aria-labelledby="modalLongTitle" aria-hidden="true">
-				  <div class="modal-dialog" role="document">
-				    <div class="modal-content">
-							<div class="modal-header">
-				        <h3 class="modal-title" style="font-family: 'Roboto Mono', monospace; color: black">Why do I sometimes see other cursors?</h3>
-				        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-				          <span aria-hidden="true">&times;</span>
-				        </button>
-				      </div>
-				      <div class="modal-body">
-				        <p>If you're on desktop, you can chat with other visitors of this site's homepage in real time by pressing <code>/</code>. Other visitors can see your message and respond with their own messages! Press <code>Esc</code> to clear your message.</p>
+    <hr />
 
-								<img src="img/cursor-chat.gif" style="width: 100%; margin-bottom: 5px"/>
+    <!-- Top section -->
+    <div class="row">
+      <div class="col-xs-12 col-sm-8 col-md-8 col-lg-8">
+        <!-- People -->
+        <div id="projects">
+          <h2>People</h2>
+          <div class="row">
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://homes.cs.washington.edu/~axz" property="homepage" aria-label="Amy Zhang"><img src="thumbnails/portraits/amyface-681f4b3b.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Amy Zhang</span></a>
+                <p property="jobTitle">Associate Professor</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://vinyoshy2.github.io" property="homepage" aria-label="Vinay Koshy"><img src="thumbnails/portraits/vkoshy-c25afd63.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Vinay Koshy</span></a>
+                <p property="jobTitle">Postdoctoral Researcher</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://annamfang.com" property="homepage" aria-label="Anna M. Fang"><img src="thumbnails/portraits/anna-headshot-d16122b8.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Anna M. Fang</span></a>
+                <p property="jobTitle">Postdoctoral Researcher</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://homes.cs.washington.edu/~ruotongw/" property="homepage" aria-label="Ruotong Wang"><img src="thumbnails/portraits/25200741-59c4c1da.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Ruotong Wang</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.galenweld.com" property="homepage" aria-label="Galen Weld"><img src="thumbnails/portraits/galen-e8bf1c36.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Galen Weld</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://kjfeng.me" property="homepage" aria-label="Kevin Feng"><img src="thumbnails/portraits/kjfeng-4b8c7864.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Kevin Feng</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://homes.cs.washington.edu/~leijiew/" property="homepage" aria-label="Leijie Wang"><img src="thumbnails/portraits/17db189c-678a-446e-bfba-447c7e834fd2-1-201-38141eb6.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Leijie Wang</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.aliciaguo.com/" property="homepage" aria-label="Alicia Guo"><img src="thumbnails/portraits/alicia-cb496a17.webp" class="person-img" property="image" alt="" width="240" height="240" style="height: auto;"><br /><span property="name">Alicia Guo</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://tbarrett553.github.io/acad_web/" property="homepage" aria-label="Teanna Barrett"><img src="thumbnails/portraits/professional-headshot-d32a50d5.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Teanna Barrett</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.mattbilik.com" property="homepage" aria-label="Matthew Bilik"><img src="thumbnails/portraits/matt-headshot-5f2fdb1f.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Matthew Bilik</span></a>
+                <p property="jobTitle">PhD Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.linkedin.com/in/shreya-s-427807202/" property="homepage" aria-label="Shreya Sathyanarayanan"><img src="thumbnails/portraits/shreya-sathyanarayanan-7655eabc.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Shreya Sathyanarayanan</span></a>
+                <p property="jobTitle">Masters Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.linkedin.com/in/gloria-guo/" property="homepage" aria-label="Bingcan(Gloria) Guo"><img src="thumbnails/portraits/img-8846-93eafeff.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Bingcan(Gloria) Guo</span></a>
+                <p property="jobTitle">Masters Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.linkedin.com/in/andrew-b-shaw/" property="homepage" aria-label="Andrew Shaw"><img src="thumbnails/portraits/andrew-shaw-97ff69d3.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Andrew Shaw</span></a>
+                <p property="jobTitle">Masters Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="members.html" property="homepage" aria-label="Iris Zhong"><img src="thumbnails/portraits/iris-fff83804.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Iris Zhong</span></a>
+                <p property="jobTitle">Undergraduate Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://samw0627-github-io.vercel.app/" property="homepage" aria-label="Sam Wong"><img src="thumbnails/portraits/sam-wong-0a980182.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Sam Wong</span></a>
+                <p property="jobTitle">Masters Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://tyzhou.com/" property="homepage" aria-label="Tony Zhou"><img src="thumbnails/portraits/tyzhou-9447b1c0.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Tony Zhou</span></a>
+                <p property="jobTitle">Undergraduate Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://nakulrajpal.com" property="homepage" aria-label="Nakul Rajpal"><img src="thumbnails/portraits/nakulrajpal-72127414.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Nakul Rajpal</span></a>
+                <p property="jobTitle">Undergraduate Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.linkedin.com/in/tanjals/" property="homepage" aria-label="Tanjal Shukla"><img src="thumbnails/portraits/tanjal-30ca3c42.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Tanjal Shukla</span></a>
+                <p property="jobTitle">Undergraduate Student</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://adib2002.github.io/" property="homepage" aria-label="Aadit Barua"><img src="thumbnails/portraits/adi-baa41bc0.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Aadit Barua</span></a>
+                <p property="jobTitle">Summer Intern</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="https://www.linkedin.com/in/timothysjo/" property="homepage" aria-label="Timothy Jo"><img src="thumbnails/portraits/timothy-jo-5949d60b.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Timothy Jo</span></a>
+                <p property="jobTitle">Summer Intern</p>
+              </span>
+            </article>
+            <article class="member-index" property="member" typeof="Person">
+              <span>
+                <a href="http://www.linkedin.com/in/jane-carney20" property="homepage" aria-label="Jane Carney"><img src="thumbnails/portraits/img-9719-40717f17.webp" class="person-img" property="image" alt="" width="240" height="240" loading="lazy" style="height: auto;"><br /><span property="name">Jane Carney</span></a>
+                <p property="jobTitle">Summer Intern</p>
+              </span>
+            </article>
+          </div>
+        </div>
+      </div>
 
-								<p><a href="https://github.com/jackyzha0/cursor-chat">Credits</a></p>
+      <div class="col-xs-12 col-sm-1 col-md-1 col-lg-1"></div>
 
-				      </div>
+      <div class="col-xs-12 col-sm-4 col-md-4" style="float: right">
+        <!-- News -->
+        <h2>News</h2>
+        <div>
+          <span property="news_item">
+            <span property="date">May 2026</span>:
+            <span property="title">Kevin successfully defends his dissertation!</span> <a href="https://www.figma.com/deck/zCGQHip6fXNnKO7pnJvzQi/Dissertation-talk--Copy-?node-id=0-1&amp;t=hP3d3a3U79cR4EXj-1" class="button"><span aria-label="Kevin successfully defends his dissertation!">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">Feb 2026</span>:
+            <span property="title">Teanna contributed to the Data &amp; Society blog series, Democratizing AI for the Global Majority</span> <a href="https://datasociety.net/points/toward-self-determined-ai-development-in-africa/" class="button"><span aria-label="Teanna contributed to the Data &amp; Society blog series, Democratizing AI for the Global Majority">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">Feb 2026</span>:
+            <span property="title">Kevin presents work on co-designing LLM behavioral policies with experts at IASEAI 2026</span> <a href="https://www.iaseai.org/our-programs/iaseai26" class="button"><span aria-label="Kevin presents work on co-designing LLM behavioral policies with experts at IASEAI 2026">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">Oct 2025</span>:
+            <span property="title">SFL at CSCW: 3 attendees, 4 papers, and 2 paper awards</span> <a href="https://cscw.acm.org/2025/" class="button"><span aria-label="SFL at CSCW: 3 attendees, 4 papers, and 2 paper awards">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">Sept 2025</span>:
+            <span property="title">Congrats to Galen for successfully defending his dissertation!</span> <a href="https://www.youtube.com/watch?v=k91N2pRLYW8" class="button"><span aria-label="Congrats to Galen for successfully defending his dissertation!">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">Sept 2025</span>:
+            <span property="title">Welcome to new postdoc Vinay and new PhD rotation student Matthew</span> <a href="https://vinyoshy2.github.io/" class="button"><span aria-label="Welcome to new postdoc Vinay and new PhD rotation student Matthew">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">June 2025</span>:
+            <span property="title">Leon and Galen win Best Paper Award at ICWSM 2025</span> <a href="https://arxiv.org/abs/2501.14163" class="button"><span aria-label="Leon and Galen win Best Paper Award at ICWSM 2025">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">June 2025</span>:
+            <span property="title">Teanna, Andrew, and Andre present two papers at FAccT 2025</span> <a href="https://facctconference.org/" class="button"><span aria-label="Teanna, Andrew, and Andre present two papers at FAccT 2025">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">June 2025</span>:
+            <span property="title">Alicia presents a paper on writers&#x27; workflows with AI at Creativity &amp; Cognition 2025</span> <a href="https://dl.acm.org/doi/full/10.1145/3698061.3726910" class="button"><span aria-label="Alicia presents a paper on writers&#x27; workflows with AI at Creativity &amp; Cognition 2025">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+          <span property="news_item">
+            <span property="date">June 2025</span>:
+            <span property="title">Andre presents paper on language variations in image captions at CVPR 2025</span> <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Ye_Semantic_and_Expressive_Variations_in_Image_Captions_Across_Languages_CVPR_2025_paper.pdf" class="button"><span aria-label="Andre presents paper on language variations in image captions at CVPR 2025">&rightarrow;</span></a>
+            <br /><br />
+          </span>
+        </div>
+      </div>
+    </div>
 
-				    </div>
-				  </div>
-				</div>
+    <hr />
 
-			</div>
-		</div>
+    <!-- Bottom section -->
+    <div class="row">
+      <div class="col-xs-12 col-sm-8 col-md-8 col-lg-8">
+        <!-- Publications -->
+        <div id="papers" class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
+          <h2>Latest Publications <a href="research.html" title="All Publications">(see all)</a></h2>
+        </div>
 
-		<hr />
+        <div>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/policypad-cover-7c4b4b45.webp" alt="PolicyPad: Collaborative Prototyping of LLM Policies" width="400" height="267" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=policypad-collaborative-prototyping-of-llm-policies">
+                  <h3 property="title" aria-label="PolicyPad: Collaborative Prototyping of LLM Policies">PolicyPad: Collaborative Prototyping of LLM Policies</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/kjfeng-4b8c7864.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Kevin Feng</span></span><span property="author"><span property="author_name">Tzu-Sheng Kuo</span></span><span property="author"><img src="thumbnails/avatars/cqz-0ddcc445.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Quan Ze (Jim) Chen</span></span><span property="author"><img src="thumbnails/avatars/inyoung-f088c10f.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Inyoung Cheong</span></span><span property="author"><span property="author_name">Kenneth Holstein</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><a href="https://chi2026.acm.org/" property="conference url"><span property="conference">CHI</span> <span property="year">2026</span></a></p>
+                <span property="links"><a href="https://arxiv.org/pdf/2509.19680" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a><a href="https://github.com/kjfeng/policypad" property="code_url" class="button"><img src="thumbnails/ui/github5.webp" alt="" width="24" height="24" loading="lazy"><span> Code</span></a><a href="https://www.figma.com/deck/5CT0lTypextdGrsOPihQOy/PolicyPad-CHI-talk?node-id=14001-82&amp;t=4YXBOtn9NGWSHDMd-1" property="slides_url" class="button"><img src="thumbnails/ui/slides.webp" alt="" width="23" height="23" loading="lazy"><span> Slides</span></a><a href="https://youtu.be/GbU9EOXjRHQ" property="video_url" class="button"><img src="thumbnails/ui/youtube.webp" alt="" width="23" height="23" loading="lazy"><span> Video</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/cocoa-cover-from-kevin-feng-5e5216df.webp" alt="Cocoa: Co-Planning and Co-Execution with AI Agents" width="400" height="267" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=cocoa-co-planning-and-co-execution-with-ai-agents">
+                  <h3 property="title" aria-label="Cocoa: Co-Planning and Co-Execution with AI Agents">Cocoa: Co-Planning and Co-Execution with AI Agents</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/kjfeng-4b8c7864.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Kevin Feng</span></span><span property="author"><span property="author_name">Kevin Pu</span></span><span property="author"><span property="author_name">Matt Latzke</span></span><span property="author"><span property="author_name">Tal August</span></span><span property="author"><span property="author_name">Pao Siangliulue</span></span><span property="author"><span property="author_name">Jonathan Bragg</span></span><span property="author"><span property="author_name">Daniel S. Weld</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span><span property="author"><span property="author_name">Joseph Chee Chang</span></span></p>
+                <p><a href="https://chi2026.acm.org/" property="conference url"><span property="conference">CHI</span> <span property="year">2026</span></a> <span class="btn btn-xs btn-warning" property="award">Best Paper</span></p>
+                <span property="links"><a href="https://arxiv.org/pdf/2412.10999" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a><a href="https://www.figma.com/deck/gEF7zwHzklH6o1dOpIFrh6/Cocoa-CHI-talk--Copy-?node-id=7-588&amp;t=StxtDAQ9fz2Y9nq1-1" property="slides_url" class="button"><img src="thumbnails/ui/slides.webp" alt="" width="23" height="23" loading="lazy"><span> Slides</span></a><a href="https://youtu.be/qOPayjrRMas" property="video_url" class="button"><img src="thumbnails/ui/youtube.webp" alt="" width="23" height="23" loading="lazy"><span> Video</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/workflow-diagram-d8408214.webp" alt="Promptimizer: User-led prompt optimization for personal content classification" width="400" height="222" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=promptimizer-user-led-prompt-optimization-for-personal-content-classification">
+                  <h3 property="title" aria-label="Promptimizer: User-led prompt optimization for personal content classification">Promptimizer: User-led prompt optimization for personal content classification</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/17db189c-678a-446e-bfba-447c7e834fd2-1-201-38141eb6.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Leijie Wang</span></span><span property="author"><img src="thumbnails/avatars/six-71205014-4f87-4423-8725-cde7d4f404ba-6ba24f0e.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Kathryn Yurechko</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><a href="https://chi2026.acm.org/" property="conference url"><span property="conference">CHI</span> <span property="year">2026</span></a></p>
+                <span property="links"><a href="https://dl.acm.org/doi/pdf/10.1145/3772318.3790923" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a><a href="https://github.com/leijie-wang/youtube-filterbuddy" property="code_url" class="button"><img src="thumbnails/ui/github5.webp" alt="" width="24" height="24" loading="lazy"><span> Code</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/subreddit-aefed74d.webp" alt="Perceptions of Moderators as a Large-Scale Measure of Online Community Governance" width="400" height="487" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=perceptions-of-moderators">
+                  <h3 property="title" aria-label="Perceptions of Moderators as a Large-Scale Measure of Online Community Governance">Perceptions of Moderators as a Large-Scale Measure of Online Community Governance</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/galen-e8bf1c36.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Galen Weld</span></span><span property="author"><span property="author_name">Leon Leibmann</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span><span property="author"><span property="author_name">Tim Althoff</span></span></p>
+                <p><a href="https://cscw.acm.org/2025/" property="conference url"><span property="conference">CSCW</span> <span property="year">2025</span></a> <span class="btn btn-xs btn-warning" property="award">Best Paper Honorable Mention</span></p>
+                <span property="links"><a href="https://arxiv.org/abs/2401.16610" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/socialvr-690b4339.webp" alt="Building Proactive and Instant-Reactive Safety Designs to Address Harassment in Social Virtual Reality" width="400" height="332" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=harassment-social-vr">
+                  <h3 property="title" aria-label="Building Proactive and Instant-Reactive Safety Designs to Address Harassment in Social Virtual Reality">Building Proactive and Instant-Reactive Safety Designs to Address Harassment in Social Virtual Reality</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/simona-1-40929d7c.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Simona Liao</span></span><span property="author"><span property="author_name">Hanwen Zhao</span></span><span property="author"><span property="author_name">Ayush Kulkarni</span></span><span property="author"><span property="author_name">Shaan Chattrath</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><a href="https://cscw.acm.org/2025/" property="conference url"><span property="conference">CSCW</span> <span property="year">2025</span></a></p>
+                <span property="links"><a href="https://arxiv.org/abs/2504.05781" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/yearplot-e10cfaca.webp" alt="Who Puts the &quot;Social&quot; in &quot;Social Computing&quot;?: Using A Neurodiversity Framing to Review Social Computing Research" width="400" height="237" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=neurodiversity-social-computing">
+                  <h3 property="title" aria-label="Who Puts the &quot;Social&quot; in &quot;Social Computing&quot;?: Using A Neurodiversity Framing to Review Social Computing Research">Who Puts the &quot;Social&quot; in &quot;Social Computing&quot;?: Using A Neurodiversity Framing to Review Social Computing Research</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/philip-sfl-pic-bd0aaee3.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Philip Baillargeon</span></span><span property="author"><img src="thumbnails/avatars/profile-pic-23-fa3d7ddb.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Jina Yoon</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><a href="https://cscw.acm.org/2025/" property="conference url"><span property="conference">CSCW</span> <span property="year">2025</span></a> <span class="btn btn-xs btn-warning" property="award">DEI Recognition Award</span></p>
+                <span property="links"><a href="https://dl.acm.org/doi/abs/10.1145/3711106" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/discord2-1a46ccdd.webp" alt="&quot;It&#x27;s Great Because It&#x27;s Ran By Us&quot;: Empowering Teen Volunteer Discord Moderators to Design Healthy and Engaging Youth-Led Online Communities" width="300" height="168" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=teen-discord-mods">
+                  <h3 property="title" aria-label="&quot;It&#x27;s Great Because It&#x27;s Ran By Us&quot;: Empowering Teen Volunteer Discord Moderators to Design Healthy and Engaging Youth-Led Online Communities">&quot;It&#x27;s Great Because It&#x27;s Ran By Us&quot;: Empowering Teen Volunteer Discord Moderators to Design Healthy and Engaging Youth-Led Online Communities</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/profile-pic-23-fa3d7ddb.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Jina Yoon</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span><span property="author"><span property="author_name">Joseph Seering</span></span></p>
+                <p><a href="https://cscw.acm.org/2025/" property="conference url"><span property="conference">CSCW</span> <span property="year">2025</span></a></p>
+                <span property="links"><a href="https://dl.acm.org/doi/abs/10.1145/3711114" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/susskind-hero-image-w-color-wash-4-webres-30f8bd91.webp" alt="Levels of Autonomy for AI Agents" width="400" height="267" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=levels-of-autonomy-for-ai-agents">
+                  <h3 property="title" aria-label="Levels of Autonomy for AI Agents">Levels of Autonomy for AI Agents</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/kjfeng-4b8c7864.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Kevin Feng</span></span><span property="author"><span property="author_name">David McDonald</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><span property="conference">Knight First Amendment Institute</span> <span property="year">2025</span></p>
+                <span property="links"><a href="https://arxiv.org/pdf/2506.12469" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a><a href="https://knightcolumbia.org/content/levels-of-autonomy-for-ai-agents-1" property="website_url" class="button"><img src="thumbnails/ui/earth4.webp" alt="" width="21" height="21" loading="lazy"><span> Website</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/llmsurvey-ffc3216d.webp" alt="LLMs as Research Tools: A Large Scale Survey of Researchers&#x27; Usage and Perceptions" width="400" height="509" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=llms-research">
+                  <h3 property="title" aria-label="LLMs as Research Tools: A Large Scale Survey of Researchers&#x27; Usage and Perceptions">LLMs as Research Tools: A Large Scale Survey of Researchers&#x27; Usage and Perceptions</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/simona-1-40929d7c.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Simona Liao</span></span><span property="author"><span property="author_name">Maria Antoniak</span></span><span property="author"><img src="thumbnails/avatars/inyoung-f088c10f.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Inyoung Cheong</span></span><span property="author"><span property="author_name">Evie Cheng</span></span><span property="author"><span property="author_name">Ai-Heng Lee</span></span><span property="author"><span property="author_name">Kyle Lo</span></span><span property="author"><span property="author_name">Joseph Chee Chang</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span></p>
+                <p><a href="https://colmweb.org/" property="conference url"><span property="conference">COLM</span> <span property="year">2025</span></a></p>
+                <span property="links"><a href="https://arxiv.org/pdf/2411.05025" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a><a href="https://github.com/allenai/llm-research-survey" property="code_url" class="button"><img src="thumbnails/ui/github5.webp" alt="" width="24" height="24" loading="lazy"><span> Code</span></a><a href="https://github.com/allenai/llm-research-survey" property="data_url" class="button"><img src="thumbnails/ui/data.webp" alt="" width="21" height="21" loading="lazy"><span> Data</span></a></span>
+              </div>
+            </div>
+          </article>
+          <article property="paper">
+            <div class="row">
+              <div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
+                <img class="img-responsive center-block" property="image" src="thumbnails/cards/plotreddit-fa353e63.webp" alt="Reddit Rules and Rulers: Quantifying the Link Between Rules and Perceptions of Governance across Thousands of Communities" width="400" height="212" loading="lazy">
+              </div>
+              <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                <a href="pub_details.html?id=reddit-rules-and-rulers">
+                  <h3 property="title" aria-label="Reddit Rules and Rulers: Quantifying the Link Between Rules and Perceptions of Governance across Thousands of Communities">Reddit Rules and Rulers: Quantifying the Link Between Rules and Perceptions of Governance across Thousands of Communities</h3>
+                </a>
+                <p><span property="author"><img src="thumbnails/avatars/1727720543071-325c41a2.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Leon Liebmann</span></span><span property="author"><img src="thumbnails/avatars/galen-e8bf1c36.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Galen Weld</span></span><span property="author"><img src="thumbnails/avatars/amyface-681f4b3b.webp" alt="" width="20" height="20" loading="lazy"> <span property="author_name">Amy Zhang</span></span><span property="author"><span property="author_name">Tim Althoff</span></span></p>
+                <p><a href="https://www.icwsm.org/2025/index.html" property="conference url"><span property="conference">ICWSM</span> <span property="year">2025</span></a> <span class="btn btn-xs btn-warning" property="award">Best Paper Award</span></p>
+                <span property="links"><a href="https://arxiv.org/abs/2501.14163" property="pdf_url" class="button"><img src="thumbnails/ui/pdf.webp" alt="" width="25" height="25" loading="lazy"><span>PDF</span></a></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
 
+      <div class="col-xs-12 col-sm-1 col-md-1 col-lg-1"></div>
 
-
-		<!-- Top section -->
-		<div class="row">
-
-			<div class="col-xs-12 col-sm-8 col-md-8 col-lg-8">
-				<!-- People -->
-				<div id="projects" mv-bar="none" mv-app="people" mv-source="https://github.com/Social-Futures-Lab/social-futures-lab.github.io">
-					<h2 >People</h2>
-
-					<div class="row">
-						<!-- Each member -->
-						<article class="member-index" property="member" typeof="Person" mv-multiple>
-							<span class="[if(alum, hideauthor)]">
-								<a href="[website_url]" property="homepage" aria-label="[name]">
-									<img src="null" class="person-img" property="image" alt=""><br />
-									<span property="name">Name</span>
-								</a>
-
-								<meta property="id" content="[name]">
-
-								<p property="jobTitle">
-									<select>
-										<option value="pi">Associate Professor</option>
-										<option value="postdoc" selected>Postdoctoral Researcher</option>
-										<option value="phd" selected>PhD Student</option>
-										<option value="visiting">Visiting Researcher</option>
-										<option value="masters">Masters Student</option>
-										<option value="undergrad">Undergraduate Student</option>
-										<option value="intern">Summer Intern</option>
-									</select>
-								</p>
-							</span>
-						</article>
-					</div>
-
-					<div hidden>
-						<datalist id="memberList">
-							<option property="person" mv-multiple mv-value="name"></option>
-						</datalist>
-					</div>
-				</div>
-
-			</div>
-
-			<div class="col-xs-12 col-sm-1 col-md-1 col-lg-1"></div>
-
-			<div class="col-xs-12 col-sm-4 col-md-4" style="float: right">
-				<!-- News -->
-				<h2>News</h2>
-
-				<div mv-bar="none" mv-app="news" mv-source="https://github.com/Social-Futures-Lab/social-futures-lab.github.io">
-					<span property="news_item" mv-multiple mv-if="$index < 10">
-						<span property="date">Date</span>:
-						<span property="title">
-							Title
-						</span>
-						
-						<a href="[link.link_url]" class="button" mv-if="'link_url' in link and link.link_url != 'null' and link.link_url != ''">
-							<span aria-label="[title]">
-								&rightarrow;
-							</span>
-						</a>
-						<br /><br />
-					</span>
-				</div>
-
-
-
-			</div>
-		</div>
-
-		<hr />
-
-		<!-- Bottom section -->
-		<div class="row">
-			<div class="col-xs-12 col-sm-8 col-md-8 col-lg-8">
-				<!-- Publications -->
-				<div id="papers" class="col-xs-12 col-sm-12 col-md-12 col-lg-12">
-					<h2>Latest Publications <a href="research.html" title="All Publications">(see all)</a></h2>
-				</div>
-
-				<div mv-bar="none" mv-app="publications" mv-source="https://github.com/Social-Futures-Lab/social-futures-lab.github.io" mv-permissions="read">
-					<article property="paper" mv-multiple mv-if="$index < 10">
-						<div class="row">
-							<!-- Thumbnail -->
-							<div class="col-xs-6 col-sm-3 col-md-3 col-lg-3">
-								<img class="img-responsive center-block" property="image" src="null" alt="Publication thumbnail">
-							</div>
-
-							<!-- Paper details -->
-							<div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
-								<a href="pub_details.html?id=[id]"></a>
-									<h3 property="title" aria-label="[title]">Paper Title</h3>
-								</a>
-
-								<p><span property="author" mv-multiple>
-									<meta property="authorData" mv-value="get(people.member, 'id=' & author_name)" />
-									<img src="[authorData.image]" alt="" mv-if="authorData != ''">
-									<span property="author_name" mv-edit-list="memberList">Author Name</span>
-								</span>
-								</p>
-
-								<p><a href="null" property="conference url">
-										<span property="conference">Conference</span>
-										<span property="year">Year</span>
-									</a>
-
-									<span class="btn btn-xs btn-warning" property="award">Award</span>
-								</p>
-
-								<span property="links">
-									<a href="null" property="pdf_url" class="button">
-										<img src="img/pdf.png"><span>PDF</span>
-									</a>
-
-									<a href="null" property="website_url" class="button">
-										<img src="img/earth4.png"><span> Website</span>
-									</a>
-
-									<a href="null" property="code_url" class="button">
-										<img src="img/github5.png"><span> Code</span>
-									</a>
-
-									<a href="null" property="data_url" class="button">
-										<img src="img/data.png"><span> Data</span>
-									</a>
-
-
-									<a href="null" property="slides_url" class="button">
-										<img src="img/slides.png"><span> Slides</span>
-									</a>
-
-									<a href="null" property="video_url" class="button">
-										<img src="img/youtube.jpg"><span> Video</span>
-									</a>
-
-									<a href="null" property="talk_url" class="button">
-										<img src="img/youtube.jpg"><span> Talk</span>
-									</a>
-								</span>
-							</div>
-
-						</div>
-					</article>
-
-				</div>
-
-			</div>
-
-			<div class="col-xs-12 col-sm-1 col-md-1 col-lg-1"></div>
-
-			<div class="col-xs-12 col-sm-4 col-md-4" style="float: right">
-
-				<!-- Courses -->
-				<h2>Courses</h2>
-
-				<div class="row">
-					<!-- Each course -->
-					<div mv-bar="no-login" mv-app="courses" mv-plugins="tinymce"  mv-storage="https://github.com/Social-Futures-Lab/social-futures-lab.github.io">
-
-						<!-- Courses item -->
-						<span property="course_item" mv-multiple mv-order="desc">
-							<div class="row">
-								<div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
-									<img class="alignleft img-responsive center-block thumbnail" property="image" src="null" alt="img alt">
-								</div>
-
-								<div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
-									<a property="course_url" aria-label="[title]"><h4 property="title" aria-label="[title]">Title</h4></a>
-
-									<p><span property="quarter">Quarter</span></p>
-
-									<!-- <p><span property="description" class="tinymce">Description</span></p> -->
-
-								</div>
-							</div>
-						</span>
-				</div>
-
-
-					<!-- <BR>
-					<span class="mini-header">
-						<h3>Tweets By @SocFuturesLab</h3>
-					</span> <a class="twitter-timeline" width="300" height="400" data-chrome="nofooter noheader noborder transparent" data-border-color="#ffffff" href="https://twitter.com/SocFuturesLab" data-widget-id="515768611978223616">
-						Tweets by @SocFuturesLab</a>
-				<script>
-				! function(d, s, id) {
-					var js, fjs = d.getElementsByTagName(s)[0],
-						p = /^http:/.test(d.location) ? 'http' : 'https';
-					if(!d.getElementById(id)) {
-						js = d.createElement(s);
-						js.id = id;
-						js.src = p + "://platform.twitter.com/widgets.js";
-						fjs.parentNode.insertBefore(js, fjs);
-					}
-				}(document, "script", "twitter-wjs");
-				</script>
-				<P></P>  -->
-			</div>
-		</div>
-
-	</div>
-
-
-
+      <div class="col-xs-12 col-sm-4 col-md-4" style="float: right">
+        <!-- Courses -->
+        <h2>Courses</h2>
+        <div class="row">
+          <div>
+            <span property="course_item">
+              <div class="row">
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <img class="alignleft img-responsive center-block thumbnail" property="image" src="thumbnails/cards/p011v8vl-5940327f.webp" alt="CSE 481p: Social Computing Capstone" width="400" height="225" loading="lazy" style="width: auto; height: auto;">
+                </div>
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <a href="http://courses.cs.washington.edu/courses/cse481p/23sp/" property="course_url" aria-label="CSE 481p: Social Computing Capstone"><h4 property="title" aria-label="CSE 481p: Social Computing Capstone">CSE 481p: Social Computing Capstone</h4></a>
+                  <p><span property="quarter">Winter 2024, Spring 2023, Winter 2022</span></p>
+                </div>
+              </div>
+            </span>
+            <span property="course_item">
+              <div class="row">
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <img class="alignleft img-responsive center-block thumbnail" property="image" src="thumbnails/cards/social-media-image-44c152a2.webp" alt="CSE 599: Social and Collaborative Computing" width="400" height="267" loading="lazy" style="width: auto; height: auto;">
+                </div>
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <a href="https://social.cs.washington.edu/cse599social/" property="course_url" aria-label="CSE 599: Social and Collaborative Computing"><h4 property="title" aria-label="CSE 599: Social and Collaborative Computing">CSE 599: Social and Collaborative Computing</h4></a>
+                  <p><span property="quarter">Spring 2021</span></p>
+                </div>
+              </div>
+            </span>
+            <span property="course_item">
+              <div class="row">
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <img class="alignleft img-responsive center-block thumbnail" property="image" src="thumbnails/cards/laptop-c07d09fb.webp" alt="CSE 440: Introduction to HCI" width="400" height="264" loading="lazy" style="width: auto; height: auto;">
+                </div>
+                <div class="col-xs-12 col-sm-9 col-md-9 col-lg-9">
+                  <a href="https://courses.cs.washington.edu/courses/cse440/21wi/" property="course_url" aria-label="CSE 440: Introduction to HCI"><h4 property="title" aria-label="CSE 440: Introduction to HCI">CSE 440: Introduction to HCI</h4></a>
+                  <p><span property="quarter">Fall 2023, Fall 2022, Fall 2021, Winter 2021</span></p>
+                </div>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Footer -->
   <div class="footer"><p>&copy; Social Futures Lab. <a href="https://github.com/Social-Futures-Lab/social-futures-lab.github.io">Site</a> built by <a href="https://homes.cs.washington.edu/~axz/" target="_blank">Amy X. Zhang</a> and <a href="http://jennyfan.com" target="_blank">Jenny Fan</a>.</p>
     <br />
-    <a href="https://www.cs.washington.edu/" target="_blank"><img src="cselogo.png" width="300px" border="0" /></a>
+    <a href="https://www.cs.washington.edu/" target="_blank"><img src="thumbnails/ui/cselogo.webp" width="300" height="32" loading="lazy" border="0" alt="UW Paul G. Allen School of Computer Science &amp; Engineering" /></a>
     <br />
   </div>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
   <script src="js/bootstrap.min.js"></script>
-  <script src="./cursor-chat-v0.2.0/dist/cursor-chat.es.js"></script>
-  </body>
+  <script src="./cursor-chat-v0.2.0/dist/cursor-chat.umd.js"></script>
+  <script>if(/[?&](edit|login)(?:[=&]|$)/i.test(window.location.search)){var s=document.createElement("script");s.src="js/edit-loader.js";document.head.appendChild(s);}</script>
+</body>
 </html>
